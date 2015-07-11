@@ -1,7 +1,11 @@
 Kontrol dosyalarının bağlandığı url'lardır.
+
 Örn : siteniz/anasayfa
+
 Burada "/anasayfa" bir rotadır. 
+
 Her rota bir kontrole gider. Aşağıdaki örnekte anasayfa, anaKontole bağlıdır.
+
 
 	<?php
 	return array(
