@@ -1,0 +1,1 @@
+Uygulamanızın Front-end kısmının saklandığı, html/css ağırlıklı proje dosyalarıdır.
