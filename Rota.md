@@ -1,25 +1,17 @@
 Kontrol dosyalarının bağlandığı url'lardır.
 Örn : siteniz/anasayfa
-Burada "/anasayfa" bir rotadır. Her rota bir kontrole gider.
+Burada "/anasayfa" bir rotadır. 
+Her rota bir kontrole gider. Aşağıdaki örnekte anasayfa, anaKontole bağlıdır.
 
 	<?php
 	return array(
 		"rotalar" => array(
-
 			array(
-					"url" => "test{sayfa}",
-					"kontrol" => "mainKontrol",
-					"get" => array(),
-					"post" => array(),
-					"validasyon" => array("H@csrf")
-				),
-
-			array(
-					"url" => "anasayfa{sayfa}-{sayfa2}",
+					"url" => "anasayfa",
 					"kontrol" => "anaKontrol",
 					"get" => array(),
 					"post" => array(),
-					"validasyon" => array("H@csrf")
+					"validasyon" => array("Oturum@Kapali")
 				),
 
 
