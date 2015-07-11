@@ -1,0 +1,1 @@
+Rotanın fonksiyonların saklandığı yapıya denir. Sayfa kontrol üzerinden çağrılır.
