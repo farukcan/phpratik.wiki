@@ -20,4 +20,4 @@ fonksiyonundur.
 
 bu fonksiyon Sayfa::yap("sayfa"); şeklinde olan kodu sayfa.html dosyasının içindeki kodun işlemiş haliyle değiştirecektir
 
-`Sayfa::yap("sayfa");` => `<html><body> sayfamız ...`
+`Sayfa::yap("sayfa");` => `?> <html><body> sayfamız ... <?php`
