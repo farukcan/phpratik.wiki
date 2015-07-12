@@ -2,7 +2,7 @@ phpratik'te projemizin klasör yapısı şu şekildedir. klasörlere ayrılan bu
 
 **Public erişimli klasörler**
 
-_bu klasörler direk erişim vardır, ve sizde kendi klasörünüzü ekleyebilirsiniz_
+_Bu klasörler direk erişim vardır, ve sizde kendi klasörünüzü ekleyebilirsiniz_
 
 `/css`
 
@@ -13,7 +13,7 @@ _bu klasörler direk erişim vardır, ve sizde kendi klasörünüzü ekleyebilir
 
 **Erişime kapalı klasörler**
 
-_bu klasörlere güvenlik sebebiyle kullanıcılar dışardan erişemez_
+_Bu klasörlere güvenlik sebebiyle kullanıcılar dışardan erişemez_
 
 `/kontrol`
 
