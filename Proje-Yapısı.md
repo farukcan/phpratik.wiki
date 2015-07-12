@@ -15,10 +15,12 @@ _Bu klasörler direk erişim vardır, ve sizde kendi klasörünüzü ekleyebilir
 
 _Bu klasörlere güvenlik sebebiyle kullanıcılar dışardan erişemez_
 
-`/kontrol`
+`/kontrol` : kontrol dosyaları burada tutulur. kontrol dosyaları .php uzantılıdır
 
 
-`/sayfa`
+`/sayfa` : sayfa dosyaları burada tutular. sayfalar .html uzantılıdır
 
 
-`/sistem`
+`/sistem` : phpratiğin kendi dosyaları ve apiler ve ayarları burada saklanır.
+
+>a
