@@ -3,12 +3,12 @@ Sayfa ve Model sistemleride apinin bir parçasıdır.
 
 
 			{
-				"ad" : "Ayar",
-				"lisans" : "Kamu",
-				"not" : "",
+				"ad" : "Her apinın adı vardır",
+				"lisans" : "Apilerin Lisansları vardır. Varsayılan Kamu Lisansı",
+				"not" : "Api hakkındaki bir bilgi verilmelidir",
 				"version": 1.00,
-				"gerekli_apiler" : [],
-				"ayar":true,
-				"cache":false,
-				"cacheonly":false
+				"gerekli_apiler" : ["gerekliapi1","gerekliapi2"],
+				"ayar":true, // o ayarın ayar dosyası olacak mı?
+				"cache":false, // apinin cache fonksiyonun var mı?
+				"cacheonly":false // apinin sadece cache fonksiyonumu var?
 			}
