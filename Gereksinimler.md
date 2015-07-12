@@ -1,8 +1,8 @@
-PHPratik için Gereksimler
+**PHPratik için Gereksimler**
 * PHP 5+
 
 
-Model sistemi için
+**Model sistemi için**
 
 * PDO eklentisi açık olmalıdır.
 
@@ -10,7 +10,7 @@ Model sistemi için
 
 
 
-Ayarlamalar:
+**Ayarlamalar:**
 
 1-php'nin her klasöre yazma ve okuma yetkisine sahip olması gerekir.
 
