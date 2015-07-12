@@ -23,4 +23,12 @@ _Bu klasörlere güvenlik sebebiyle kullanıcılar dışardan erişemez_
 
 `/sistem` : phpratiğin kendi dosyaları ve apiler ve ayarları burada saklanır.
 
->a
+> `/sistem/rota.php` : rotalar bu dosyada tanınmlanır
+
+> `/sistem/api` : apiler burda kendi adıyla saklanır. bir api 2 dosya bulundur. .php(kendi) ve .json(önbilgisi)
+
+> `/sistem/ayar` : bütün ayarlar burada saklanır. apilerde burada kendi ayarları için .php dosyası oluşturur.
+
+> `/sistem/fonksiyon` : frameworkun öz fonksiyonları bu klasörde saklanır.
+
+> `/sistem/cache` : cache(önbellek) dosyaları burada oluşturur ve saklanır.
