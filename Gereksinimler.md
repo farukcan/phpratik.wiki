@@ -1,5 +1,5 @@
 **PHPratik için Gereksimler**
-* PHP 5+
+* PHP 5+ _(Birçok frameworkun aksine phpratik eklenti veya composer gerektirmez)_
 
 
 **Model sistemi için**
