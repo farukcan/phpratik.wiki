@@ -8,7 +8,7 @@ Framework, mevcut rotalar üzerinden, kontrol dosyasına erişirerek bir cache d
 3. Kontrol dosyası : apilerin cache fonksiyonları tarafından değiştirilmiş şekilde.
 
 
-**Bu dosyayı framework oluşturken şunları yapar.**
+**Framework her rota için kodları cache ederken şunları yapar **
 
 1. Rotanın gerekli get/post değişkeni şartlarını başa ekle ( Girdi::gerekliGet(x) )
 
