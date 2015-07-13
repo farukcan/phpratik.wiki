@@ -33,15 +33,16 @@ ALTKALIP
        içerik nuraya gelecektir
        <div> alan(içerik) </div>
     @ParçaSonu
+
 SAYFA1
 
-   @ParçaBaşı(başlık)
-      SAYFA1 in başlığı
-   @ParçaSonu
+	   @ParçaBaşı(başlık)
+	      SAYFA1 in başlığı
+	   @ParçaSonu
 
-   @ParçaBaşı(içerik)
-      SAYFA1 in içeriği
-   @ParçaSonu
+	   @ParçaBaşı(içerik)
+	      SAYFA1 in içeriği
+	   @ParçaSonu
 
 
 # Şablonlama kodları
