@@ -53,4 +53,4 @@ Bu url de alınan değişkine kontrol dosyasında `$değişken` olarak direk glo
 
 
 
-**Kullanıcı olmayan bir rotaya erişmeye çalışırsa 404 hatası alır.**
+**Kullanıcı olmayan bir rotaya erişmeye çalışırsa 404 hatası alır.** Bknz: `sistem/fonksiyon/404.php`
