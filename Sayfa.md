@@ -1,4 +1,48 @@
-Uygulamanızın Front-end kısmının saklandığı, html/css ağırlıklı proje dosyalarıdır.
+Uygulamanızın Front-end kısmının saklandığı, html/css ağırlıklı proje dosyalarıdır. Webmastere çok büyük kolaylıklar sağlamaktadır.
+
+# Sayfaların Kalıtımı
+
+ Bir web sitesi tasarlarken, tek parça halinde tasarlamayız. Menüler, Başlıklar, İçerikler, AltTaraf diye parçalara ayırırız. Bu parçalarda sayfadan sayfaya değişir. PHPratik tasarımı parçalayarak basitliği indirmeye  çalışır. Her parçayı bir kalıba ayırır.
+
+Eğer bir sayfanın kalıbı varsa sayfayı adlandırırken `sayfa@ustkalıp` şeklinde`@` işareti ile belirtiriz
+
+Örnek bir web site tasarlayalım.
+
+x tane sayfa oluşturalım sayfaların içine
+
+ANAKALIP
+ALTKALIP@ANAKALIP
+SAYFA1@ALTKALIP@ANAKALIP
+MENU1
+FOOTER
+
+ANAKALIP
+
+    <div> alan(başlık) </div>
+    <div> alan(menüler) </div>
+    <div> alan(sayfa) </div>
+    DahilEt('FOOTER')
+
+ALTKALIP
+
+    @ParçaBaşı(menüler)
+       Alt kalıbın menülei bu şekildeir
+       DahitEt('MENU1')
+    @ParçaSonu
+    @ParçaBaşı(sayfa)
+       içerik nuraya gelecektir
+       <div> alan(içerik) </div>
+    @ParçaSonu
+SAYFA1
+
+   @ParçaBaşı(başlık)
+      SAYFA1 in başlığı
+   @ParçaSonu
+
+   @ParçaBaşı(içerik)
+      SAYFA1 in içeriği
+   @ParçaSonu
+
 
 # Şablonlama kodları
 
