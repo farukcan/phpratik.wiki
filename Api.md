@@ -15,5 +15,5 @@ Sayfa ve Model sistemleride apinin bir parçasıdır.
 
 Api dosyaları tamamen küçük harfli olur. fakat kullanımı baş harf büyük olmalıdır.
 
-Apiadi::fonksiyon(...);
+`Apiadi::fonksiyon(...);`
 
