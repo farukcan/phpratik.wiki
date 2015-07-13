@@ -50,3 +50,7 @@ URL üzerinde bir değişken bulunur. ÖRN `...{değişken}...`
 URL üzerinde değişkeni `{değişken}` veya `|değişken|` şeklinde tanımlayabilirsiniz.
 
 Bu url de alınan değişkine kontrol dosyasında `$değişken` olarak direk global değişkenmiş gibi erişibilirsiniz.
+
+
+
+**Kullanıcı olmayan bir rotaya erişmeye çalışırsa 404 hatası alır.**
