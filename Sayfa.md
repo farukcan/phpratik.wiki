@@ -10,11 +10,15 @@ Eğer bir sayfanın kalıbı varsa sayfayı adlandırırken `sayfa@ustkalıp` ş
 
 5 tane sayfa(.html dosyası) oluşturalım /sayfa klasörünü
 
-	ANAKALIP
-	ALTKALIP@ANAKALIP
-	SAYFA1@ALTKALIP@ANAKALIP
-	MENU1
-	FOOTER
+	ANAKALIP => sitemiz hemen hemen bu kalıpta olacaktır
+	ALTKALIP@ANAKALIP => bir alt kalıp daha olsun, kısmı kalıp değişikliği için
+	SAYFA1@ALTKALIP@ANAKALIP => kalıplardan oluşmuş ilk sayfamız...
+	MENU1 => menülerin alınacağı bir sayfa olsun
+	FOOTER => footerin alıcncağı bir sayfa olsun
+
+Dikkat ALTKALIP ve SAYFA1 kalıtılmış sayfalar olduğu için sadece parçalardan oluşur. Bu parça dizi @ParçaBaşı(parça) ve @ParçaSonu arasında gelir. Fakat kalıtılmamış sayfalarda normal bir html sayfası kadar özgürüz.
+
+alan(parca) : al sayfalarsan buraya gelecek olan parçaları ifade eder.
 
 ANAKALIP
 
