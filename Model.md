@@ -26,6 +26,7 @@ veya
 
 
 birden çok değer istersek
+
     $insanlar = insan::hepsiniBul("dogumtarihi > 1900");
     $insanlar[0] ... $insanlar[n] ...
 
