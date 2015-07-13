@@ -27,6 +27,8 @@ HTMl kodları arasında php işlemleri yapama
 
 ## if-else
 
+@if(şart) -> @elseif(şart) -> @else -> @end veya @endif
+
 	@if(5>7)
 		<br> Bu gösterilmeyecek. Çünkü 5 7 den küçüktür
 	@elseif(13>7 && 50==100/5)
@@ -36,14 +38,18 @@ HTMl kodları arasında php işlemleri yapama
 	@endif
 
 ## for
+
 @for(şart,şart,şart) -> @end veya @endfor
+
 	Normal php deki gibi aslında herşey <br>
 	@for($i=0;$i<5;$i++)
 		<li> {{ ($i+1) }} . şey </li>
 	@endfor
 
 ## foreach
+
 @foreach(array as sırası => elemanı) -> @end veya @endforeach
+
 	foreachin kullanımında phpdekinde farkı yok
 	@foreach($insanlar as $insan)
 		Adı : {{ $insan->ad }} <br>
@@ -51,7 +57,9 @@ HTMl kodları arasında php işlemleri yapama
 	@endforeach
 
 ## while
+
 @while(şart) -> @end
+
 	{{{ $i = 15 }}}
 	15 ten geriye sayalım : <br>
 	@while($i--)
