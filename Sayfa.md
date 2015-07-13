@@ -10,6 +10,14 @@ Eğer bir sayfanın kalıbı varsa sayfayı adlandırırken `sayfa@ustkalıp` ş
 
 5 tane sayfa(.html dosyası) oluşturalım /sayfa klasörünü
 
+	ANAKALIP
+	ALTKALIP@ANAKALIP 
+	SAYFA1@ALTKALIP@ANAKALIP
+	MENU1
+	FOOTER
+
+---
+
 	ANAKALIP => sitemiz hemen hemen bu kalıpta olacaktır
 	ALTKALIP@ANAKALIP => bir alt kalıp daha olsun, kısmı kalıp değişikliği için
 	SAYFA1@ALTKALIP@ANAKALIP => kalıplardan oluşmuş ilk sayfamız...
