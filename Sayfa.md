@@ -10,11 +10,11 @@ Eğer bir sayfanın kalıbı varsa sayfayı adlandırırken `sayfa@ustkalıp` ş
 
 x tane sayfa oluşturalım sayfaların içine
 
-ANAKALIP
-ALTKALIP@ANAKALIP
-SAYFA1@ALTKALIP@ANAKALIP
-MENU1
-FOOTER
+	ANAKALIP
+	ALTKALIP@ANAKALIP
+	SAYFA1@ALTKALIP@ANAKALIP
+	MENU1
+	FOOTER
 
 ANAKALIP
 
