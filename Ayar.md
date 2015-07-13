@@ -5,7 +5,9 @@ phpratigin ayarları `/sistem/ayar/genel.php` de saklanır.
 `/sistem/ayar/ayar.php` dosyasına kişisel ayarlarınızı ekleyebilirsiniz.
 
 `= Ayar::al(apiadı,ayaradı)` ayarlara erişebilirsiniz.
+
 apiadı girilmezse: genel proje ayarlarını alırsınız. (yani sistem/ayar/ayar.php içindekileri)
+
 ayardı girilmezse ayarları dizi olarak alırsınız. array("OrnekAyar" => "degeri") olarak.
 
 
