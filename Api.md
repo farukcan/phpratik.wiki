@@ -12,3 +12,8 @@ Sayfa ve Model sistemleride apinin bir parçasıdır.
 				"cache":false, // apinin cache fonksiyonun var mı?
 				"cacheonly":false // apinin sadece cache fonksiyonumu var?
 			}
+
+Api dosyaları tamamen küçük harfli olur. fakat kullanımı baş harf büyük olmalıdır.
+
+Apiadi::fonksiyon(...);
+
