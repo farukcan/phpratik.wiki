@@ -38,6 +38,6 @@ veya sıralı bir şekilde istersek
 
 Model sistemine göre birincil anahtar(prima) _primary_column_name = "id" dir. Değiştirmek isterseniz.
 ``sistem/cache/modeller/MODEL.php` `dosyasına
-        protected static $_primary_column_name = 'yeniprimarysutun';
+    protected static $_primary_column_name = 'yeniprimarysutun';
 
 
