@@ -2,25 +2,55 @@ Uygulamanızın Front-end kısmının saklandığı, html/css ağırlıklı proj
 
 # Şablonlama kodları
 
+## {{ php }}
+
+Bir PHP değişkeni veya değerini bastır(echo). (Not: bu işlemler tek satırlık olmalıdır)
+
+	Benim adım {{ $ad }} , PHP değişkenleri kullanabilirim. <br>
+	İşlemde yapabilirim çünkü {{ (5+3)*5 }} yaşındayım. <br>
+	<b> Ortalamam : {{ ortalama($ben) }} olduğu için php fonksiyonlarıda kullanabiliyorum
+
+## {{{ php }}}
+
+HTMl kodları arasında php işlemleri yapama
+
+	$b diye değişken olsun ve değeri {{ $b = 5 }} olsun.<br>
+	$c diye değişken olsun ve değeri {{ $c = 7 }} olsun.<br>
+	Aşağıdaki iki kelime arasında bir şey olmayacaktır. <br>
+	<b>Elma {{{ $a=$b+$c }}} Armut</b> <br>
+	<p>Fakat $a değeri {{ $a }} (13) olacaktır. </p>
+	fakat bu kullanım sadece tek satırlık php işlemi yapar <br>
+	<i>Aşağıdaki kullanım çok satırlık işlem yapar.</i> <br>
+	{{{ $a=$b ; $c=$d }}} <br>
+	Onun için çok satırlık php işlemlerinde satırlar arasına <b>;</b> işareti koyun
+	$a={{ $a }} $b={{ $b }} $c={{ $c }} $d={{ $d }}
+
 ## if-else
 
 	@if(5>7)
-		<br> Bu gösterilmeyecek
-	@elseif(13>7 && 50=100/5)
-		<b> Fakat Bu  HTML Kodu gösterilecek 
+		<br> Bu gösterilmeyecek. Çünkü 5 7 den küçüktür
+	@elseif(13>7 && 50==100/5)
+		<b> Fakat Bu  HTML Kodu gösterilecek . Üstteki şartlar doğrudur
 	@else
-		<b> Eğer üsteki şart sağlanmasaydı bu gösterilirdi
+		<b> Eğer üsteki şart sağlanmasaydı bu gösterilirdi. FAkat üstteki şart doğru
 	@endif
 
 ## for
-
+	Normal php deki gibi aslında herşey <br>
 	@for($i=0;$i<5;$i++)
 		<li> {{ ($i+1) }} . şey </li>
 	@endfor
 
 ## foreach
-
+	foreachin kullanımında phpdekinde farkı yok
 	@foreach($insanlar as $insan)
 		Adı : {{ $insan->ad }} <br>
 		Yaş : {{ $insan->yas }} <br>
 	@endforeach
+
+## while
+	{{{ $i = 15 }}}
+	15 ten geriye sayalım : <br>
+	@while($i--)
+		<li> {{ $i }}  </li>
+	@end
