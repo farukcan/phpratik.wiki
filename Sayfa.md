@@ -8,7 +8,7 @@ Eğer bir sayfanın kalıbı varsa sayfayı adlandırırken `sayfa@ustkalıp` ş
 
 Örnek bir web site tasarlayalım.
 
-x tane sayfa oluşturalım sayfaların içine
+5 tane sayfa(.html dosyası) oluşturalım /sayfa klasörünü
 
 	ANAKALIP
 	ALTKALIP@ANAKALIP
