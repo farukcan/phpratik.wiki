@@ -25,6 +25,28 @@ HTMl kodları arasında php işlemleri yapama
 	Onun için çok satırlık php işlemlerinde satırlar arasına <b>;</b> işareti koyun
 	$a={{ $a }} $b={{ $b }} $c={{ $c }} $d={{ $d }}
 
+## DahilEt
+
+@DahitEt('sayfa') veya @include('sayfa')
+
+Başka bir sayfanın kodlarının aynısı alıp buraya dahil eder.
+
+x sayfası olsun;
+
+    <b> burası x sayfanın kodlarıdır
+
+y sayfası olsun;
+
+    Merhaba ben y sayfası <br>
+    <b> alt tarafı x sayfasından alacağım <br>
+    @DahilEt('x')
+
+sonuç : 
+
+    Merhaba ben y sayfası <br>
+    <b> alt tarafı x sayfasından alacağım <br>
+    <b> burası x sayfanın kodlarıdır
+
 ## if-else
 
 @if(şart) -> @elseif(şart) -> @else -> @end veya @endif
