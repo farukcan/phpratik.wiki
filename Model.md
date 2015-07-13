@@ -16,3 +16,24 @@ bir "insan" ın silinmesi
     $insan = insan::al(1); // veya ->getById (1 idsine sahip insanı alır)
     $insan->sil(); // veya ->delete();
 
+veya
+
+    $insan = insan::tekiniBul("ad = 'Faruk');
+
+veya
+
+    $insan = insan::tekiniBul("ad = ?",array("faruk")); // bu şekilde kullanım daha güvenli
+
+
+birden çok değer istersek
+    $insanlar = insan::hepsiniBul("dogumtarihi > 1900");
+    $insanlar[0] ... $insanlar[n] ...
+
+
+veya sıralı bir şekilde istersek
+
+    $insanlar = insan::hepsiniBul("dogumtarihi > ? ORDER BY dogumtarihi",array(1994))
+    
+
+
+
