@@ -2,7 +2,7 @@ Bir kullanıcının , verilerini sunucu tarafında tutan apidir. O kullanıcı i
 
 (Tekil kullanıcı için Hesap apisini kontrol edebilirsiniz)
 
-Oturum@check validasyonundan veya Oturum::check() fonksiyonundan sonra.
+Oturum@kullan validasyonundan veya Oturum::kullan() fonksiyonundan sonra.
 
 $_OTURUM["değişken"] = "değer" 
 
