@@ -15,6 +15,8 @@ _Bu klasörler direk erişim vardır, ve sizde kendi klasörünüzü ekleyebilir
 
 _Bu klasörlere güvenlik sebebiyle kullanıcılar dışardan erişemez_
 
+`/model` : model classları burada tutulur. model dosyaları .php uzantılıdır
+
 `/kontrol` : kontrol dosyaları burada tutulur. kontrol dosyaları .php uzantılıdır
 
 
