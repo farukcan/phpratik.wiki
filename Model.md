@@ -1,6 +1,6 @@
 PHPratik model sistemi farklı bir bakış açısı getirmiştir. PHPratikte model kavramı şu anlama gelir;
 
-Veritabanındaki tabloların, nesneye dayalı olarak kullanımı.
+Veritabanındaki tabloların, nesneye dayalı olarak kullanımı. tablo ve model isimleri hep küçük harf olmak zorundadır
 
 Misal: "insan" tablomuz olsun. Bu tablonunda id,ad ve dogumtarihi diye sutunları olsun. Normal PHPde bu tabloloyu SQL kodları ile değiştirirdik fakat PHPratik basit bir bakış açısıyla her tabloyu bir class haline getirdi.
 
