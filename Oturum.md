@@ -20,6 +20,6 @@ Bunun ayarları sistem/ayar/oturum.php dosyası içinden yapılabilir. Yapıldı
 
 `Oturum::$ip `veya `Oturum::ip()`, fonksiyonları kullanıcının ip adresini döndürür. 
 
-$_OTURUM["creation-time"] veya Oturum::al("creation-time") oturumum ilk oluşturulma zamanıdır.
+`$_OTURUM["creation-time"]` veya `Oturum::al("creation-time")` oturumum ilk oluşturulma zamanını döndürür.
 
 Oturumların, browser tarafındaki geçerlilik süreleri sistem/ayar/oturum.php'dan ayarlanabilir. Varsayılan olarak 1 saattir. Kullanıcı 1 saat birşey yapmazsa , oturum kapanır.
