@@ -2,5 +2,10 @@ PHPratiğin hesap apisi, kullanıcı hesaplarını kontrol etme, oturum açma/ka
 
 Model ve Oturum apilerine bağımlı çalışır. Bu 2 apisinin tanımlanması gerekmektedir.
 
+## Hesap::kullan()
+Eğer kontrolde, hesap apisi kullanacaksınız. Bu fonksiyonu kullanmalısınız. veya validasyona `Hesap@Kullan` ibaresi eklemelisiniz.
+
+## Hesap::login($kullanıcıAdı,$şifre)
+
 ## Ayarlanması
 `sistem/ayar/hesap.php` dosyası üzerinden ayarları yapılmalıdır.
