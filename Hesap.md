@@ -6,6 +6,8 @@ Model ve Oturum apilerine bağımlı çalışır. Bu 2 apisinin tanımlanması g
 Eğer kontrolde, hesap apisi kullanacaksınız. Bu fonksiyonu kullanmalısınız. veya validasyona `Hesap@Kullan` ibaresi eklemelisiniz.
 
 ## Hesap::login($kullanıcıAdı,$şifre)
+Oturum açma işlemi başarılı olursa, user modeli döndürür.
+Eğer başarısız olursa, false (bool) döndürür.
 
 ## Ayarlanması
 `sistem/ayar/hesap.php` dosyası üzerinden ayarları yapılmalıdır.
