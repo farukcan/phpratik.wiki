@@ -30,7 +30,6 @@ return array(
 		"usernameColumn" => "username", //varchar
 		"passwordColumn" => "password", //varchar
 		"yetkiColumn" => "yetkiler", //varchar
-		"yetkiler" => "adminlik",
 		"hash" => "sha1" // veya md5 veya yok
 
 	);
