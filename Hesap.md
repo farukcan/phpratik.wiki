@@ -9,6 +9,16 @@ Eğer kontrolde, hesap apisi kullanacaksınız. Bu fonksiyonu kullanmalısınız
 Oturum açma işlemi başarılı olursa, user modeli döndürür.
 Eğer başarısız olursa, false (bool) döndürür.
 
+## Hesap::logout();
+çıkış yapar
+
+## Hesap::$sahibi;
+oturum açmış hesap sahibini döndürür
+
+## Hesap::yetkilimi($yetki)
+veritabanında virgülle ayrılı varchar olarak saklanan yetkilerde arama yapar
+"admin,ekle,makale" -> Hesap::yetkilimi("ekle") == true
+
 ## Ayarlanması
 `sistem/ayar/hesap.php` dosyası üzerinden ayarları yapılmalıdır.
 
