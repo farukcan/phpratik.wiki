@@ -12,17 +12,16 @@ Eğer başarısız olursa, false (bool) döndürür.
 ## Ayarlanması
 `sistem/ayar/hesap.php` dosyası üzerinden ayarları yapılmalıdır.
 
+```
+<?php
+return array(
+		// hesap apisi ayarları
+		"model" => "user",
+		"usernameColumn" => "username", //varchar
+		"passwordColumn" => "password", //varchar
+		"yetkiColumn" => "yetkiler", //varchar
+		"yetkiler" => "adminlik",
+		"hash" => "sha1" // veya md5 veya yok
 
-`<?php`
-`return array(`
-		`// hesap apisi ayarları`
-		`"model" => "user",`
-		`"usernameColumn" => "username",` //varchar
-		`"passwordColumn" => "password",` //varchar
-		`"yetkiColumn" => "yetkiler",` //varchar
-		`"yetkiler" => "adminlik",`
-		`"hash" => "sha1" // veya md5 veya yok`
-
-	`);`
-
-
+	);
+```
