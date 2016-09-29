@@ -1,5 +1,8 @@
 Uygulamanızın Front-end kısmının saklandığı, html/css ağırlıklı proje dosyalarıdır. Webmastere çok büyük kolaylıklar sağlamaktadır.
 
+## Sayfa::yap($sayfa)
+Bu fonksiyon bir sayfayı otomatik olarak oluşturur ve işler. Sayfa apisinin kullanılacak ek fonksiyonudur.
+
 # Sayfaların Kalıtımı
 
  Bir web sitesi tasarlarken, tek parça halinde tasarlamayız. Menüler, Başlıklar, İçerikler, AltTaraf diye parçalara ayırırız. Bu parçalarda sayfadan sayfaya değişir. PHPratik tasarımı parçalayarak basitliği indirmeye  çalışır. Her parçayı bir kalıba ayırır.
