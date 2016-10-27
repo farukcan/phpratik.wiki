@@ -4,6 +4,7 @@ Veritabanındaki tabloların, nesneye dayalı olarak kullanımı. tablo ve model
 
 Misal: "insan" tablomuz olsun. Bu tablonunda id,ad ve dogumtarihi diye sutunları olsun. Normal PHPde bu tabloloyu SQL kodları ile değiştirirdik fakat PHPratik basit bir bakış açısıyla her tabloyu bir class haline getirdi.
 * Model kontrolde kullanıldığı zaman, otomatik olarak "model" klasörü altınca class'ı oluşturulur. Bu class değiştirilebilir.
+* kontrol'de class ismi hiçmeden kullanılırsa, class:import() ile dahil edilmesi gerekir;
 
 "insan" eklenmesi:
 
